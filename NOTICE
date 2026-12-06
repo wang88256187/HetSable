@@ -1,0 +1,13 @@
+HetSable
+Copyright 2026 The HetSable authors
+
+This repository contains a modified copy of Mava (https://github.com/instadeepai/Mava),
+taken at commit e1cc61d and distributed under the Apache License, Version 2.0.
+Copyright 2022 InstaDeep Ltd.
+
+Changes to Mava: added the HetSable networks (mava/networks/het_retention.py,
+het_sable_network.py, sable_sep_network.py, het_mixed_network.py), the HetSable training systems
+(mava/systems/het_sable/), mava/utils/heterogeneity.py, the environment wrappers
+mava/wrappers/typed_recall.py, het_lbf.py, latency_lbf.py and smax_hide_cooldown.py, and their
+configs; modified mava/utils/make_env.py, mava/wrappers/__init__.py and
+mava/configs/network/rec_retention.yaml to register them.

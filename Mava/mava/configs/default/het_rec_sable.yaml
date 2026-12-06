@@ -1,0 +1,11 @@
+defaults:
+  - logger: logger
+  - arch: anakin
+  - system: sable/rec_sable
+  - network: rec_retention
+  - env: hetero_lbf # heterogeneous by default; non-heterogeneous envs fall back to n_types=1 (== vanilla Sable)
+  - _self_
+
+hydra:
+  searchpath:
+    - file://mava/configs

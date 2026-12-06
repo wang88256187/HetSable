@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+Mava/results*/
+Mava/checkpoints/
+Mava/outputs/
+Mava/multirun/
+logs*/
+*.jsonl
