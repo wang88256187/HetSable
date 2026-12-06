@@ -80,7 +80,8 @@ Analysis scripts are run from the repository root.
 | Decay readout (learned time constants) | – | `kappa_readout.py` |
 | Per-type truncation test | – | `trunc_eval_gen.py`, `analyze_trunc_gen.py` |
 | Capacity bound (Proposition, bound table) | – | `capacity_bound.py` |
-| Cost vs. number of types | – | `bench_types.py`, `summarize_bench.py` |
+| Cost vs. number of types and number of agents (Appendix B) | `bench_idle.sh` (runs `bench_types.py`, `bench_n.py`) | `summarize_bench_idle.py` |
+| Appendix H: mixed discrete/continuous team | `mixed_ppo_seeds.py` (uses `sequential_mixed_demo.py`) | `summarize_bench_idle.py` |
 | Appendix C: SMAX with hidden cooldowns | `make_jobs_w3hc.sh`, `make_jobs_w3la.sh`, `chain_w3hc_diag.sh`, `chain_w3la_diag.sh` | `analyze_w3hc.py` |
 | Appendix C: LBF with delayed actions | `make_jobs_w3lat.sh`, `chain_w3lat_diag.sh` | `analyze_w3lat.py` |
 | Appendix D: memory routing | `routed*` runs in `make_jobs_w1_tr.sh`, `make_jobs_w1_lbf.sh` | `w1_tr_route.py`, `w1_lbf_route.py` |
